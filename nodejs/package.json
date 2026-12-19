@@ -1,0 +1,9 @@
+{
+  "name": "gmq-example-nodejs",
+  "private": true,
+  "description": "Connect to GMQ over mutual TLS with MQTT.js",
+  "license": "MIT",
+  "dependencies": {
+    "mqtt": "^5.10.0"
+  }
+}

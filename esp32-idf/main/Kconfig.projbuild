@@ -1,0 +1,15 @@
+menu "GMQ"
+
+config GMQ_BROKER_URI
+    string "Broker URI"
+    default "mqtts://mqtt.greatmqtt.com:8883"
+    help
+        Address of the GMQ broker, as broker_address from the portal.
+
+config GMQ_CLIENT_ID
+    string "Client ID"
+    default "sensor-01"
+    help
+        The device's client ID: GMQ_CLIENT_ID in certs/<name>/connection.env.
+
+endmenu

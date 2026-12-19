@@ -1,0 +1,5 @@
+# GMQ refuses MQTT 3.1.1: build esp-mqtt with MQTT 5.
+CONFIG_MQTT_PROTOCOL_5=y
+# The broker's certificate chains to ISRG Root X1 (Let's Encrypt), in the bundle.
+CONFIG_MBEDTLS_CERTIFICATE_BUNDLE=y
+CONFIG_MBEDTLS_CERTIFICATE_BUNDLE_DEFAULT_FULL=y

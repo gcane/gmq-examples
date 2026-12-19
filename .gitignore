@@ -1,0 +1,17 @@
+# Device keys and certificates never go into git.
+certs/
+*.key
+*.pem
+*.env
+.env
+
+node_modules/
+__pycache__/
+.venv/
+
+# ESP-IDF build output
+esp32-idf/build/
+esp32-idf/sdkconfig
+esp32-idf/sdkconfig.old
+esp32-idf/dependencies.lock
+esp32-idf/managed_components/
