@@ -79,7 +79,7 @@ Expected output (Python):
 
 ```
 connected: Success
-received demo/sensor-01/temperature {"celsius": 21.3, "ts": 1766140800}
+received demo/sensor-01/temperature {"celsius": 21.3, "ts": 1797671352}
 ```
 
 Messages from the other examples show up too, since they all share `demo/#`.
@@ -110,7 +110,7 @@ Messages from the other examples show up too, since they all share `demo/#`.
 
 | Example | How |
 |---|---|
-| `provision/`, `python/`, `nodejs/`, `node-red/` | syntax-checked; end-to-end run against `mqtt.greatmqtt.com` pending |
+| `provision/`, `python/`, `nodejs/`, `node-red/` | run together against `mqtt.greatmqtt.com` (2026-12-19): each one received the others' messages |
 | `esp32-idf/` | compiled with ESP-IDF 5.4.1 for ESP32; not yet run on hardware |
 
 ## Licence
