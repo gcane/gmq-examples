@@ -101,7 +101,7 @@ Messages from the other examples show up too, since they all share `demo/#`.
 | Symptom | Likely cause |
 |---|---|
 | TLS handshake fails | wrong `device.pem`/`device.key` pair, or the client does not send a certificate |
-| Connection refused, reason 0x87 (not authorized) | certificate revoked, or issued by another account |
+| Connection refused, reason 0x8A (banned), or disconnected with 0x98 | certificate revoked, or account suspended |
 | Connection refused, reason 0x84 (unsupported protocol version) | the client is using MQTT 3.1.1 |
 | Disconnected with reason 0x8E | another connection is using the same certificate |
 | Subscribe or publish refused (0x87) | the device's permissions in the portal do not cover the topic |
