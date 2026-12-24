@@ -45,7 +45,7 @@ static void on_mqtt_event(void *arg, esp_event_base_t base, int32_t id, void *da
         break;
     case MQTT_EVENT_ERROR:
         if (event->error_handle->error_type == MQTT_ERROR_TYPE_CONNECTION_REFUSED) {
-            // 0x87 not authorized: certificate not issued by your account, or revoked.
+            // 0x8a banned: certificate revoked, or account suspended.
             ESP_LOGE(TAG, "connection refused, reason 0x%02x",
                      event->error_handle->connect_return_code);
         } else {
